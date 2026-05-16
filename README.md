@@ -1,12 +1,14 @@
 # Uncommon Internet After Interfaces
 
-A 17-slide keynote manifesto on machine economies, autonomous transactions, and the post.ui web.
+A 45-slide keynote manifesto on machine economies, autonomous transactions, and the post.ui web.
 
 Delivered at **ClawCamp Human+Tech Week 2026**, May 11, 2026, The Hibernia Bank, San Francisco.
 
 Speaker: **Rayyan Zahid** ([linkedin.com/in/rayyanzahid](https://linkedin.com/in/rayyanzahid))
 
 Live: [uncommon-internet-after-interfaces.vercel.app](https://uncommon-internet-after-interfaces.vercel.app)
+
+> Forked from [internet-after-interfaces](https://github.com/RayyanZahid/internet-after-interfaces) on 2026-05-16. Shares the same Cloudflare sync worker (`wss://iai-sync.rayyanzahidpk.workers.dev`) for phone-pairing.
 
 ## What this is
 

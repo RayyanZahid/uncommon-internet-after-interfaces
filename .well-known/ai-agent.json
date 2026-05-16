@@ -4,7 +4,7 @@
   "agent": {
     "name": "Uncommon Internet After Interfaces",
     "version": "2.0.0",
-    "updated": "2026-05-11",
+    "updated": "2026-05-16",
     "callable": false,
     "description": "A 45-slide manifesto on machine economies, autonomous transactions, and the post.ui web. Covers the web's three generations, the 21-point Cloudflare Agent Readiness audit, and how agentify scaffolds the catch-up path in 2-7 days. Presented at ClawCamp Human+Tech Week 2026, San Francisco. The deck itself is agent-readable. Recursive proof of thesis.",
     "tagline": "Same data. Eyes or agents. The interface is the contract."
